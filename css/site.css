@@ -150,6 +150,7 @@ body.effects-on .interest-tag:hover { transform: translateY(-3px); border-color:
 .pub-title a:hover { color: var(--accent); text-decoration: underline; }
 .pub-authors { margin: 0 0 10px; color: var(--muted); font-size: 15px; line-height: 1.85; }
 .pub-authors strong, .pub-authors b { color: var(--ink); font-weight: 650; }
+.equal-author { color: var(--accent-dark); font-weight: 700; font-size: 0.9em; line-height: 0; }
 .pub-authors a { text-decoration: none; }
 .pub-authors-full { margin: 9px 0; font-size: 14px; }
 .pub-authors-full[open] summary { margin-bottom: 8px; }
