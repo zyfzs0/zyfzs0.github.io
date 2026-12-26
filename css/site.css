@@ -136,6 +136,7 @@ body.effects-on .interest-tag:hover { transform: translateY(-3px); border-color:
 .news-list li::before { content: ""; position: absolute; top: 21px; left: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 
 .publication-group + .publication-group { margin-top: 35px; }
+.publication-group, .pub-entry[id] { scroll-margin-top: inherit; }
 .group-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 8px; font-size: 16px; font-weight: 650; color: #596888; }
 .group-heading small { font-size: 14px; font-weight: 400; }
 .pub-entry { position: relative; padding: 25px 0 27px; border-bottom: 1px solid var(--line); transform-origin: center center; transition: transform 220ms ease, background 220ms ease; }
